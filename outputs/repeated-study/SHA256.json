@@ -1,0 +1,15 @@
+{
+  "conditions.json": "3f872336b0ab35d8569bb78792dff298077ed567498ab4f0dd333b2ae9d85fb4",
+  "review_counts.jsonl.gz": "d59742dc4a448dde3f621901b2773dba9f6a6364b1cfa3d4836de0e8b284f0dc",
+  "scores.json": "d899c6373537adb94513fa1b09cef35d6345919f22fcd0d7b972b0facbe5beeb",
+  "registries/final-transfer-and-model-analysis/analysis.json": "7956f2af6fe7355b369fa18c849a8013504b23ca048bdf3871393b50fc6f0047",
+  "registries/three-seed-analysis/analysis.json": "ff7d33daf947a8b6ceb21e9226137b9966c1b3a6a2ac4f9ff3bbc94cfecc9d79",
+  "registries/three-seed-analysis/error_counts_by_seed_language.csv": "ab4e2bed3eab9287600bd5504e4ab6d3197d44913452a0991f27b5211c7e1d74",
+  "registries/three-seed-analysis/food_checkpoint_trajectory.md": "0fb96dbc34fa0bcbc0af2088af2b7a43e83485ce0ddd44ce52a99407edce8524",
+  "registries/three-seed-analysis/food_lower_lr_comparison.json": "307f592a5a5060b97b3b54968c0ecb822feb19ad4b61a2ad432de80663341652",
+  "registries/three-seed-analysis/language_summary.csv": "56514dc3e649de6c0133df401068de75c7f8bbed97472f9356c41fb121c5e8c6",
+  "registries/three-seed-analysis/mt5_checkpoint_selection.csv": "f507e87626084193c9d0bf03ae89549523808e4bda65b60c27bcc02998365f4d",
+  "registries/swahili-explanation/food-final-test-comparison/comparison.json": "be0202976942148299254cd0f585626412c4d05168182dde6a8594c2d1c491cb",
+  "registries/swahili-explanation/phone-three-seed-comparison/comparison.json": "bccacde34cd23d8c7136fe1d3009d3c0bdd9af863eb72eca0fafe5d8c3d9b807",
+  "registries/swahili-explanation/three-seed-weighted-comparison/comparison.json": "4c370ebaf7c75a89f9a2808dc34c43be9efc2237543840e1bf74822f8fff35fe"
+}

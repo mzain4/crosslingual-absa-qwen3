@@ -1,0 +1,3 @@
+# The repeated-study manifest checks exact bytes on every platform.
+outputs/repeated-study/** text eol=lf
+*.gz binary
